@@ -9540,5 +9540,18 @@
     "start_date_local": "2026-11-27T04:06:56",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 5084.3701171875,
+    "elevation_gain": 45.3497314453125,
+    "id": "25238271468",
+    "moving_time": 1989.7569885253906,
+    "name": "Alberton Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-11-29T18:49:15",
+    "type": "Run",
+    "year": 2026
   }
 ]

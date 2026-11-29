@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:57:24.360700+00:00",
+  "generated_at": "2026-11-29T21:58:33.928086+00:00",
   "years": {
     "2018": {
       "MountainBikeRide": {
@@ -5305,6 +5305,15 @@
           "distance": 5676.240234375,
           "elevation_gain": 57.6533203125,
           "moving_time": 2019.5199890136719
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "25238271468"
+          ],
+          "count": 1,
+          "distance": 5084.3701171875,
+          "elevation_gain": 45.3497314453125,
+          "moving_time": 1989.7569885253906
         }
       },
       "VirtualRide": {
