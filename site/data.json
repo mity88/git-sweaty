@@ -6623,6 +6623,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25252038343",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 17,
+      "name": "Alberton Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25269267947",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11948,6 +11957,15 @@
           "distance": 5084.3701171875,
           "elevation_gain": 45.3497314453125,
           "moving_time": 1989.7569885253906
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "25269267947"
+          ],
+          "count": 1,
+          "distance": 7015.06982421875,
+          "elevation_gain": 54.9368896484375,
+          "moving_time": 2717.1720275878906
         }
       },
       "VirtualRide": {
@@ -13120,7 +13138,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
-  "generated_at": "2026-12-02T12:47:19.330998+00:00",
+  "generated_at": "2026-12-03T16:57:54.856225+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
   "repo": "mity88/git-sweaty",
