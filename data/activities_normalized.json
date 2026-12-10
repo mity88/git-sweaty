@@ -9605,5 +9605,18 @@
     "start_date_local": "2026-12-08T21:13:31",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25346343002",
+    "moving_time": 1813.1240234375,
+    "name": "Cardio",
+    "raw_activity_type": "indoor_cardio",
+    "raw_type": "indoor_cardio",
+    "start_date_local": "2026-12-09T21:43:01",
+    "type": "Workout",
+    "year": 2026
   }
 ]
