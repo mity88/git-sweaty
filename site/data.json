@@ -6686,6 +6686,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25369119572",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 6,
+      "name": "Alberton Road Cycling",
+      "subtype": "road_biking",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25412674211",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11856,6 +11865,15 @@
           "distance": 106619.2109375,
           "elevation_gain": 861.0,
           "moving_time": 13577.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "25412674211"
+          ],
+          "count": 1,
+          "distance": 167940.859375,
+          "elevation_gain": 959.0,
+          "moving_time": 20486.0
         }
       },
       "Run": {
@@ -13246,7 +13264,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
-  "generated_at": "2026-12-16T07:14:35.214464+00:00",
+  "generated_at": "2026-12-16T22:26:47.117727+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
   "repo": "mity88/git-sweaty",
