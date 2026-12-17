@@ -9670,5 +9670,18 @@
     "start_date_local": "2026-12-16T06:16:50",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 229658.09375,
+    "elevation_gain": 2214.0,
+    "id": "25425228798",
+    "moving_time": 31142.0,
+    "name": "Mafube Road Cycling",
+    "raw_activity_type": "road_biking",
+    "raw_type": "road_biking",
+    "start_date_local": "2026-12-17T05:21:43",
+    "type": "Ride",
+    "year": 2026
   }
 ]

@@ -6695,6 +6695,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25412674211",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 5,
+      "name": "Mafube Road Cycling",
+      "subtype": "road_biking",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25425228798",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11874,6 +11883,15 @@
           "distance": 167940.859375,
           "elevation_gain": 959.0,
           "moving_time": 20486.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "25425228798"
+          ],
+          "count": 1,
+          "distance": 229658.09375,
+          "elevation_gain": 2214.0,
+          "moving_time": 31142.0
         }
       },
       "Run": {
@@ -13264,7 +13282,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
-  "generated_at": "2026-12-16T22:26:47.117727+00:00",
+  "generated_at": "2026-12-17T19:28:38.381544+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
   "repo": "mity88/git-sweaty",
