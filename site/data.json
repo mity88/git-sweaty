@@ -6704,6 +6704,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25425228798",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 6,
+      "name": "Okhahlamba Road Cycling",
+      "subtype": "road_biking",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25433371761",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11892,6 +11901,15 @@
           "distance": 229658.09375,
           "elevation_gain": 2214.0,
           "moving_time": 31142.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "25433371761"
+          ],
+          "count": 1,
+          "distance": 151191.96875,
+          "elevation_gain": 1872.0,
+          "moving_time": 22283.0
         }
       },
       "Run": {
@@ -13282,7 +13300,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
-  "generated_at": "2026-12-17T19:28:38.381544+00:00",
+  "generated_at": "2026-12-18T19:22:53.585487+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
   "repo": "mity88/git-sweaty",

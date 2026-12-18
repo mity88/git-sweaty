@@ -9683,5 +9683,18 @@
     "start_date_local": "2026-12-17T05:21:43",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 151191.96875,
+    "elevation_gain": 1872.0,
+    "id": "25433371761",
+    "moving_time": 22283.0,
+    "name": "Okhahlamba Road Cycling",
+    "raw_activity_type": "road_biking",
+    "raw_type": "road_biking",
+    "start_date_local": "2026-12-18T06:19:11",
+    "type": "Ride",
+    "year": 2026
   }
 ]
