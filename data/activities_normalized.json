@@ -9696,5 +9696,18 @@
     "start_date_local": "2026-12-18T06:19:11",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 164793.65625,
+    "elevation_gain": 1737.0,
+    "id": "25443439120",
+    "moving_time": 24020.0,
+    "name": "Nottingham Road Road Cycling",
+    "raw_activity_type": "road_biking",
+    "raw_type": "road_biking",
+    "start_date_local": "2026-12-19T06:21:16",
+    "type": "Ride",
+    "year": 2026
   }
 ]

@@ -6713,6 +6713,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25433371761",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 6,
+      "name": "Nottingham Road Road Cycling",
+      "subtype": "road_biking",
+      "type": "Ride",
+      "url": "https://connect.garmin.com/modern/activity/25443439120",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11910,6 +11919,15 @@
           "distance": 151191.96875,
           "elevation_gain": 1872.0,
           "moving_time": 22283.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25443439120"
+          ],
+          "count": 1,
+          "distance": 164793.65625,
+          "elevation_gain": 1737.0,
+          "moving_time": 24020.0
         }
       },
       "Run": {
@@ -13300,7 +13318,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
-  "generated_at": "2026-12-18T19:22:53.585487+00:00",
+  "generated_at": "2026-12-19T18:58:12.324490+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
   "repo": "mity88/git-sweaty",
