@@ -9709,5 +9709,18 @@
     "start_date_local": "2026-12-19T06:21:16",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 50554.171875,
+    "elevation_gain": 285.0,
+    "id": "25479636511",
+    "moving_time": 6283.0,
+    "name": "Alberton Road Cycling",
+    "raw_activity_type": "road_biking",
+    "raw_type": "road_biking",
+    "start_date_local": "2026-12-23T04:39:04",
+    "type": "Ride",
+    "year": 2026
   }
 ]
