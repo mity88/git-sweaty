@@ -6731,6 +6731,15 @@
       "type": "Ride",
       "url": "https://connect.garmin.com/modern/activity/25479636511",
       "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 19,
+      "name": "Cardio",
+      "subtype": "indoor_cardio",
+      "type": "Workout",
+      "url": "https://connect.garmin.com/modern/activity/25503873724",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13320,6 +13329,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1813.8690185546875
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "25503873724"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1807.9139404296875
         }
       },
       "multi_sport": {
@@ -13336,7 +13354,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
-  "generated_at": "2026-12-24T20:23:40.870975+00:00",
+  "generated_at": "2026-12-25T20:20:13.387906+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/79a38a9a-6abb-4375-b612-edfafdac7f21",
   "repo": "mity88/git-sweaty",
