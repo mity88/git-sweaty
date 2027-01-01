@@ -9761,5 +9761,18 @@
     "start_date_local": "2026-12-27T05:34:59",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 23395.73046875,
+    "elevation_gain": 0.0,
+    "id": "25577560585",
+    "moving_time": 3609.0,
+    "name": "Indoor Cycling",
+    "raw_activity_type": "indoor_cycling",
+    "raw_type": "indoor_cycling",
+    "start_date_local": "2027-01-01T16:01:24",
+    "type": "VirtualRide",
+    "year": 2027
   }
 ]
